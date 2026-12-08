@@ -88,8 +88,8 @@ higher on the practice window but materially worse in selloffs.
 - The final window is unseen. If it is a steady alt rally, buy-and-hold
   entries will score slightly higher than this bot. If it is a selloff or
   choppy, this bot should score materially higher than them. Nothing here
-  guarantees a paid place: 4,564 entries were in at last check, and only
-  three places pay.
+  guarantees a paid place: 6,714 entries were in at last check (8 Dec 2026),
+  and only three places pay.
 - The bot needs at least one filled trade to be prize-eligible; it makes
   three buys on its first three lines, so that bar is met immediately.
 - Fills happen at the next candle's open, so the guard exits one to two bars
